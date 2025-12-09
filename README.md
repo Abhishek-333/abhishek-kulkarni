@@ -1,5 +1,5 @@
-Hi 👋, I'm Abhishek Kulkarni
-Aspiring VLSI Design Engineer | RTL | Verilog | FPGA | SoC
+<h1 align="center">Hi 👋, I'm Abhishek Kulkarni</h1>
+<h3 align="center">Aspiring VLSI Design Engineer | RTL | Verilog | FPGA | SoC</h3>
 
 ---
 
@@ -41,6 +41,10 @@ Aspiring VLSI Design Engineer | RTL | Verilog | FPGA | SoC
 
 ---
 
+### 📫 Connect With Me  
+📌 Mail: kulkarniabhishekh333@gmail.com
+
+---
 
 ### ⚡ Fun Fact  
-Chips run the world — and I want to help design them. 😄ni
+Chips run the world — and I want to help design them. 😄
